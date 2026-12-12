@@ -1,0 +1,5 @@
+﻿=== GATE 1: eval --limit 10 vs baseline (can it) ===
+
+GATE (gate-v1): INCONCLUSIVE
+  - candidate: n=10 < min_samples=15 -> chưa đủ bằng chứng
+exit code: 2 (2 = INCONCLUSIVE)
