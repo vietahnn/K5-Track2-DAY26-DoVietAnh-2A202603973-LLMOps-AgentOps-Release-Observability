@@ -9,10 +9,19 @@
       "commit_message": "v1 baseline production",
       "created_at": "2026-12-12T10:38:07+00:00",
       "langfuse_version": 4
+    },
+    {
+      "version": 2,
+      "digest": "sha256:947ac47c2047a5b3",
+      "bundle_path": "release/bundles/v2.yaml",
+      "model": "logix-mini",
+      "commit_message": "v2 bổ sung luật P1/P2/P3, luật escalate và ví dụ vào prompt để nâng priority_acc và escalate_acc của v1 (73.3%)",
+      "created_at": "2026-12-12T16:14:31+00:00",
+      "langfuse_version": 8
     }
   ],
   "labels": {
-    "production": 1
+    "production": 2
   },
   "label_history": [
     {
@@ -21,6 +30,13 @@
       "to": 1,
       "at": "2026-12-12T10:38:08+00:00",
       "reason": "bootstrap"
+    },
+    {
+      "label": "production",
+      "from": 1,
+      "to": 2,
+      "at": "2026-12-12T16:14:41+00:00",
+      "reason": "promoted (PASS) release rel-b5533d1650"
     }
   ]
 }
