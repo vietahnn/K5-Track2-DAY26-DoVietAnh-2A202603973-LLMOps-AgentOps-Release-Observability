@@ -1,6 +1,11 @@
 name: logix-ops-triage
-description: Trợ lý phân loại ticket vận hành LogiX-VN — v2 bổ sung luật priority/escalate và ví dụ, sửa điểm yếu của v1.
-commit_message: v2 bổ sung luật P1/P2/P3, luật escalate và ví dụ vào prompt để nâng priority_acc và escalate_acc của v1 (73.3%)
+description: >-
+  Trợ lý phân loại ticket vận hành LogiX-VN — v2 bổ sung luật priority/escalate và ví dụ,
+  sửa điểm yếu của v1. REVIEW (MSSV 2A202603973): eval-gate PASS so với v1 —
+  score 73.3% -> 96.7%, priority 55.0% -> 100.0%, escalate 70.0% -> 95.0%.
+commit_message: >-
+  v2 bổ sung luật P1/P2/P3, luật escalate và ví dụ vào prompt để nâng priority_acc
+  và escalate_acc của v1 (73.3%) — eval-gate PASS
 model: logix-mini
 params:
   temperature: 0.2
