@@ -1,0 +1,9 @@
+T002 6c51783e515c93f3a0d7c5186bd53577 | {"category": "sai_dia_chi", "priority": "P3", "escalate": false, "summary": "[sai_dia_chi/P3] Đ
+T003 e81e2556c0385808df833b7317b78818 | {"category": "giao_tre", "priority": "P3", "escalate": true, "summary": "[giao_tre/P3] Đơn LX57
+T016 54704c90a5faff145ab28aae9977274f | {"category": "sai_dia_chi", "priority": "P3", "escalate": true, "summary": "[sai_dia_chi/P3] Đơ
+T025 caaad1bf5441203eaae4a9ddc14d4ae4 | {"category": "sai_dia_chi", "priority": "P1", "escalate": true, "summary": "[sai_dia_chi/P1] Đơ
+T027 270131f7aeafe90d18a7c0740f931e63 | {"category": "khac", "priority": "P1", "escalate": false, "summary": "[khac/P1] Làm sao để đổi 
+T041 28ade042ad5511cb3099184e1f6d63b8 | {"category": "hoan_tien", "priority": "P3", "escalate": false, "summary": "[hoan_tien/P3] Yêu c
+T048 f34cc1b35b3c2fcd12844568a7856a41 | {"category": "sai_dia_chi", "priority": "P3", "escalate": false, "summary": "[sai_dia_chi/P3] T
+T052 3b77b10fb8fcf1082c9272d4a2c04154 | {"category": "hang_hong", "priority": "P3", "escalate": false, "summary": "[hang_hong/P3] nồi c
+T053 27c609a6254af96865156062fe548636 | {"category": "giao_tre", "priority": "P2", "escalate": true, "summary": "[giao_tre/P2] Tôi chờ 
