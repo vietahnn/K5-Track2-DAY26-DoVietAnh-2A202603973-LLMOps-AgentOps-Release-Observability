@@ -18,6 +18,15 @@
       "commit_message": "v2 bổ sung luật P1/P2/P3, luật escalate và ví dụ vào prompt để nâng priority_acc và escalate_acc của v1 (73.3%)",
       "created_at": "2026-12-12T16:14:31+00:00",
       "langfuse_version": 8
+    },
+    {
+      "version": 3,
+      "digest": "sha256:c4301d7754dac833",
+      "bundle_path": "release/bundles/v3-hotfix.yaml",
+      "model": "logix-pro",
+      "commit_message": "Nâng model để tăng chất lượng phân loại",
+      "created_at": "2026-12-12T16:29:53+00:00",
+      "langfuse_version": 9
     }
   ],
   "labels": {
@@ -37,6 +46,20 @@
       "to": 2,
       "at": "2026-12-12T16:14:41+00:00",
       "reason": "promoted (PASS) release rel-b5533d1650"
+    },
+    {
+      "label": "production",
+      "from": 2,
+      "to": 3,
+      "at": "2026-12-12T16:35:24+00:00",
+      "reason": "override-promoted (FAIL) release rel-1a38751c29"
+    },
+    {
+      "label": "production",
+      "from": 3,
+      "to": 2,
+      "at": "2026-12-12T16:36:22+00:00",
+      "reason": "rollback: Hotfix v3 lam tang chi phi 16.6x va latency 1.74x, chat luong chua kiem chung (INC-1042)"
     }
   ]
 }
