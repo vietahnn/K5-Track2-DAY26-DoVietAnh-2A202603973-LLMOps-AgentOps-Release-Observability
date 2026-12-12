@@ -1,6 +1,10 @@
 name: logix-ops-triage
-description: Hotfix do đồng nghiệp đẩy lên lúc 23h, nhờ bạn review và phát hành.
-commit_message: Nâng model để tăng chất lượng phân loại
+description: >-
+  Hotfix do đồng nghiệp đẩy lên lúc 23h, nhờ bạn review và phát hành.
+  REVIEW (MSSV 2A202603973): eval-gate FAIL - p95_latency_ratio 1.7383 > 1.3,
+  cost_ratio 16.6455 > 2.0. Khong merge. Da rollback production ve v2.
+commit_message: >-
+  Nâng model để tăng chất lượng phân loại (REVIEW: eval-gate FAIL, khong merge)
 model: logix-pro
 params:
   temperature: 0.2
